@@ -1,0 +1,33 @@
+{
+ "nagad_number": "01333584115",
+ "packages": [
+  {
+   "credits": 20,
+   "price": 80.0
+  },
+  {
+   "credits": 40,
+   "price": 150.0
+  },
+  {
+   "credits": 60,
+   "price": 190.0
+  },
+  {
+   "credits": 80,
+   "price": 210.0
+  },
+  {
+   "credits": 100,
+   "price": 250.0
+  },
+  {
+   "credits": 120,
+   "price": 280.0
+  }
+ ],
+ "app_version": "1.0.0",
+ "update_title": "NSG CHEATS Update",
+ "update_message": "A new version is available.",
+ "update_link": ""
+}

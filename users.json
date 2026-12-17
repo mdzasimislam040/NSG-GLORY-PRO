@@ -1,0 +1,18 @@
+{
+ "nsgcheats": {
+  "email": "mdzasim36black@gmail.com",
+  "password_hash": "H6T9haDTBwunjo9D9TuXvw==$Ee7fdf1SMRgsHWX4ygkzPXb5twsDHzNvcCiov6nwYR0H/1nX/TtFK6dtXf9Kt1NNRuZMrZTmC/t7kIDJXuqvjQ==",
+  "credits": 20,
+  "created_at": 1797507093,
+  "version": "1.0.0",
+  "blocked": false
+ },
+ "zasim": {
+  "email": "mdzasim404@gmail.com",
+  "password_hash": "r3UfAJfc2vzocWndq7fNpw==$zWrcDQBADykSbbMR60At2OiGSB+cwM/B8lK6LBFFvsMZr3LoRhRHROiMiXYyafghGJFGSpVJIjfsjCA4EKk2CA==",
+  "credits": 0,
+  "created_at": 1797507236,
+  "version": "1.0.0",
+  "blocked": false
+ }
+}

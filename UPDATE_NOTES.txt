@@ -1,0 +1,18 @@
+NSG CHEATS - RED/BLACK UI REFRESH
+================================
+
+This update is based on the uploaded NSG_CHEATS.zip.
+
+Changed:
+- Refreshed dashboard styling to a premium black/red theme.
+- Added subtle page entrance motion.
+- Added pointer/touch feedback and a lightweight synthesized click sound.
+- Kept the existing dashboard markup and existing API calls intact.
+
+Not included in this visual refresh:
+- New authentication / registration backend.
+- Credit wallet, Nagad payment submission, screenshot review and admin approval.
+- Admin user moderation / package pricing management.
+These require a separately implemented and deployed secure backend; they are not safely created by changing CSS alone.
+
+No existing Python engine files were rewritten by this UI-only update.
